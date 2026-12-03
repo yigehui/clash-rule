@@ -80,4 +80,11 @@ payload:
   - DOMAIN-KEYWORD,kunlun
   - DOMAIN-SUFFIX,hndyjyfw.gov.cn
   - IP-CIDR,163.192.58.188/32,no-resolve
+  - DOMAIN-SUFFIX,joinquant.com
+  - DOMAIN-SUFFIX,ioutu.cn
+  - DOMAIN-SUFFIX,wps.cn
+  - DOMAIN-SUFFIX,10010.com
+  - DOMAIN-SUFFIX,wo.cn
+  - DOMAIN-SUFFIX,sf-express.com
+  - DOMAIN-SUFFIX,mp.weixin.qq.com
   - DOMAIN-SUFFIX,southernfund.com
