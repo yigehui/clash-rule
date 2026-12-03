@@ -109,3 +109,5 @@ DOMAIN-SUFFIX,iz8qkg.com
 DOMAIN-SUFFIX,kin6c1.com
 DOMAIN-SUFFIX,biggggg.com
 DOMAIN-SUFFIX,olddddd.com
+# 木偶/玩偶 spider（机房 IP 被拒，须家宽直连）
+DOMAIN-SUFFIX,wogg.net
