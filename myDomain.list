@@ -87,3 +87,5 @@ DOMAIN-KEYWORD,kunlun
 DOMAIN-SUFFIX,hndyjyfw.gov.cn
 # ysp-live 服务端 IP（播放列表/m3u8 仍从这里取）
 IP-CIDR,163.192.58.188/32,no-resolve
+# 南方基金
+DOMAIN-SUFFIX,southernfund.com
