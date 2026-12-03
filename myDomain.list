@@ -97,3 +97,6 @@ DOMAIN-SUFFIX,sf-express.com
 DOMAIN-SUFFIX,mp.weixin.qq.com
 # 南方基金
 DOMAIN-SUFFIX,southernfund.com
+# 影视/图床源（直连）
+DOMAIN-SUFFIX,888484.xyz
+DOMAIN-SUFFIX,666291.xyz
