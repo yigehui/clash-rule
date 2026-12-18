@@ -102,3 +102,6 @@ payload:
   - DOMAIN-SUFFIX,lanzouw.com
   - DOMAIN-SUFFIX,dongpian17.com
   - DOMAIN-SUFFIX,bing.com
+  - DOMAIN-SUFFIX,tailscale.com
+  - DOMAIN-SUFFIX,tailscale.io
+  - DOMAIN-SUFFIX,ts.net

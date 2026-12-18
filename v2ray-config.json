@@ -104,7 +104,10 @@
         "wogg.net",
         "lanzouw.com",
         "dongpian17.com",
-        "bing.com"
+        "bing.com",
+        "ts.net",
+        "tailscale.io",
+        "tailscale.com"
     ],
     "ip": [
         "163.192.58.188/32"
