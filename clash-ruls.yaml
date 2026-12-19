@@ -106,3 +106,4 @@ payload:
   - DOMAIN-SUFFIX,tailscale.io
   - DOMAIN-SUFFIX,ts.net
   - DOMAIN-SUFFIX,iforgot.apple.com
+  - DOMAIN-SUFFIX,doubao.com
